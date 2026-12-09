@@ -1,0 +1,4 @@
+{"interaction_id":"i01","user_id":"u01","domain":"Technology","query":"How should I compare two laptops?","response":"Use a concise table and explain the trade-offs with verifiable specifications."}
+{"interaction_id":"i02","user_id":"u01","domain":"Art","query":"Help me choose a museum exhibition.","response":"Give the historical context first, then a short recommendation."}
+{"interaction_id":"i03","user_id":"u01","domain":"Food","query":"Suggest a relaxing evening meal.","response":"Recommend a simple meal, explain substitutions, and keep the answer concise."}
+

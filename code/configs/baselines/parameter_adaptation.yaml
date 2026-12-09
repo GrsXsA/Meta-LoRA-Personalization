@@ -1,0 +1,28 @@
+methods:
+  SFT_LoRA:
+    rank: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules: [q_proj, v_proj]
+    target_steps: 5
+    target_learning_rate: 0.005
+  OPPU:
+    rank: 16
+    alpha: 32
+    dropout: 0.05
+    target_steps: 5
+    target_learning_rate: 0.005
+    objective: original
+  IDL:
+    shared_components: 4
+    rank: 16
+    target_steps: 5
+    target_learning_rate: 0.005
+  CoPL:
+    graph_epochs: 30
+    graph_learning_rate: 0.0001
+    graph_regularization: 0.000001
+    lora_rank: 8
+    lora_alpha: 16
+    lora_dropout: 0.1
+

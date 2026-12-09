@@ -1,0 +1,6 @@
+HiCUPID:
+  source_domains: [Major, Self-improvement, Social Media, Family, Forms of Living, Technology, Environment, Electronics, Religion, Art]
+  target_domains: [Politics, Music, Finance, Beauty, Food]
+LaMP-QA:
+  target_domains: [Parenting, Interpersonal, Politics, Law, Philosophy]
+  source_domain_rule: all_public_training_domains_excluding_the_five_targets

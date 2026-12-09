@@ -1,0 +1,14 @@
+methods:
+  BiPO:
+    objective: released_default
+    target_gradient_updates: 0
+  CHAMELEON:
+    objective: released_default
+    target_gradient_updates: 0
+  OPAD:
+    objective: released_default
+    support_budget_matched: true
+  Proactive:
+    objective: released_default
+    support_budget_matched: true
+

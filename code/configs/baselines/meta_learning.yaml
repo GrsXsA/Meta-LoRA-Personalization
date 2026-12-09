@@ -1,0 +1,12 @@
+methods:
+  MAML:
+    inner_steps: 5
+    inner_learning_rate: 0.0001
+    outer_learning_rate: 0.00005
+    parameter_subset: lora
+  Vanilla_Meta_LoRA:
+    inner_steps: 5
+    inner_learning_rate: 0.0001
+    outer_learning_rate: 0.00005
+    support_objective: nll_only
+

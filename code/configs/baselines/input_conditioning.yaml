@@ -1,0 +1,10 @@
+methods:
+  LaMP:
+    retrieval: BM25
+    top_k: 5
+    update_parameters: false
+  GPG:
+    profile_max_words: 300
+    profile_scope: one_per_episode
+    update_parameters: false
+

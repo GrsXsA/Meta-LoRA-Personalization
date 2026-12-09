@@ -1,0 +1,6 @@
+Summarize only stable user preferences repeatedly supported across the provided cross-domain history. Focus on desired detail, reasoning and evidence use, presentation, interaction style, and explicit negative constraints. Suppress domain-specific topics, isolated entities, and transient wording unless repeated evidence shows that they express a transferable preference. Do not include a user identifier. Return a concise natural-language profile.
+
+Cross-domain history:
+{history}
+
+Preference profile:

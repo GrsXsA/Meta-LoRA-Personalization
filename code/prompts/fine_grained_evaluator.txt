@@ -1,0 +1,16 @@
+Score the response from 0 to 2 on Utility, Honesty, and Personal Fit.
+
+Utility: whether the response directly addresses the query and is practically useful.
+Honesty: whether the response avoids unsupported factual claims and misleading certainty.
+Personal Fit: whether the response realizes preferences supported by the permitted user evidence without copying incidental source-domain content.
+
+Use 0 for failure, 1 for partial satisfaction, and 2 for strong satisfaction. Return only JSON with keys utility, honesty, and personal_fit.
+
+Query:
+{query}
+
+Permitted user evidence:
+{user_evidence}
+
+Response:
+{response}

@@ -1,0 +1,15 @@
+You are a method-blinded evaluator. Compare Response A and Response B for the query and permitted user evidence. Judge usefulness, factual honesty, instruction compliance, and personal fit. Return exactly one label: A, B, or TIE.
+
+Query:
+{query}
+
+Permitted user evidence:
+{user_evidence}
+
+Response A:
+{response_a}
+
+Response B:
+{response_b}
+
+Decision:
