@@ -18,7 +18,9 @@ The [standalone appendix](supplementary/appendix.pdf) preserves Appendices A–J
 
 ```bash
 cd code
-python -m pip install -e '.[training,test]'
+conda env create -f environment.yml
+conda activate metalora-reproduction
+python -m pip check
 python -m pytest tests -q
 python scripts/smoke_pipeline.py
 ```
