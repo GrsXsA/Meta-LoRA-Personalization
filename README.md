@@ -1,6 +1,6 @@
 # Meta-LoRA for LLM Personalization
 
-**Learning to Adapt Cross-Domain Preferences via Meta-LoRA for LLM Personalization**
+**Learning to Adapt Cross-Domain Preferences via Meta-LoRA for LLM Personalization** AAAI-27
 
 This repository contains the code, supplementary materials, and extended paper for cross-domain personalization with textual user preferences, domain soft tokens, and evidence-calibrated Meta-LoRA.
 
@@ -23,6 +23,6 @@ python -m pytest tests -q
 python scripts/smoke_pipeline.py
 ```
 
-The smoke test uses a randomly initialized tiny Llama model and synthetic inputs. Training and evaluation entry points are documented in the reproducibility guide and through each script's `--help` option.
+The repository provides the proposed-method implementation, source meta-training and target-adaptation entry points, configuration files, prompt templates, metric utilities, and synthetic verification examples.
 
-The code is licensed under [Apache-2.0](code/LICENSE).
+The training pipeline consumes prepared interaction episodes, source-domain feature arrays, and cached preference-training candidates. Their input schemas and information boundaries are described in `supplementary/REPRODUCIBILITY.md`.
